@@ -2,11 +2,11 @@ cask "kubebolt" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "2.7.0"
-  sha256 arm:          "04b51838b6e13ccf6b150549b0a935c0c35c2cda1b0b28a77b48a61cf771a5a7",
-         intel:        "3f04f3841dbe2c2aed9521786fcdc26be932fb4d46e04aaa70e0ab9dba232527",
-         arm64_linux:  "ddf26e3cc798f8df9aa68f63d5fb5e93e4ec5abaa190cb89717e0fbc2377710f",
-         x86_64_linux: "619a4773accf2c28ed94440fe4a829f2a5a2370c25ca6acf39943720e8f29242"
+  version "2.7.1"
+  sha256 arm:          "1d8cdcc0533ccdb0655104149c8a1a727abadfcc80692745c3d9fd7b1d61e998",
+         intel:        "f12b4a174a861a6d03d1b347646d9380ef37946fe6c4b7c39b0bec2f89daec69",
+         arm64_linux:  "49f199e543c3444ca63610f186be998479530c241bfd3d9f88576a1965292559",
+         x86_64_linux: "02e6bc002f444505c3f036b119a6a24d8ce71733c03f9a664b3144ec13c6ab39"
 
   url "https://github.com/clm-cloud-solutions/kubebolt/releases/download/v#{version}/kubebolt-#{os}-#{arch}"
   name "KubeBolt"
